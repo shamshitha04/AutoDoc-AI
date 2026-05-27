@@ -1,0 +1,9 @@
+streamlit
+chromadb
+langchain
+tree-sitter
+tree-sitter-languages
+pydantic
+python-dotenv
+pytest
+requests
